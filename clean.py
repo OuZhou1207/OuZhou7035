@@ -30,6 +30,7 @@ def main():
 
         final_df.to_csv(output, index=False)
         print(f"✅ Success! Cleaned data saved to: {output}")
+        print(f"Output file shape: {final_df.shape} (rows, columns)")
 
     except FileNotFoundError as e:
         print(f"Error: File not found - {e}")
